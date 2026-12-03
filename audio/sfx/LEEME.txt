@@ -1,0 +1,2 @@
+Aquí van las explosiones grabadas (opcionales): explosion-small.mp3, explosion-big.mp3 y explosion-planet.mp3.
+Los textos para ElevenLabs están al final de docs/guion-voz-supervisora.md

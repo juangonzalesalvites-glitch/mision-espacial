@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="description" content="Misión Espacial: un juego 3D sobre el precio de la ambición." />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <title>Misión Espacial</title>
+    <script type="module" crossorigin src="./assets/index-DFiG5VF7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BD8h6iRW.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="ui"></div>
+
+    <!-- Pantalla de carga (visible desde el primer instante) -->
+    <div id="loading" class="loading" role="status">
+      <p data-i18n="menu.loading">Cargando el sistema solar…</p>
+      <div class="loading-bar"><i></i></div>
+    </div>
+
+    <!-- Aviso para girar el celular: lo muestra el CSS solo en vertical y con pantalla táctil -->
+    <div class="rotate" role="alert">
+      <svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="22" y="8" width="20" height="34" rx="4" /><path d="M14 48c6 8 30 8 36 0" /><path d="M46 44l4 4-5 3" />
+      </svg>
+      <h2 data-i18n="rotate.title">Gira tu celular</h2>
+      <p class="muted" data-i18n="rotate.body">Misión Espacial se juega en horizontal.</p>
+      <button class="btn btn-primary" type="button" data-action="landscape" data-i18n="rotate.action">Poner en horizontal</button>
+      <p class="muted rotate-help" hidden data-i18n="rotate.help">Tu celular no dejó girar la pantalla. Activa «Girar automáticamente» en los ajustes rápidos y ponlo de lado.</p>
+      <button class="btn btn-ghost" type="button" data-action="portrait" data-i18n="rotate.portrait">Seguir en vertical</button>
+    </div>
+
+  </body>
+</html>

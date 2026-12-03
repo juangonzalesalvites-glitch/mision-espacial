@@ -1,0 +1,2 @@
+Aquí van los MP3 de la voz de la supervisora (m1-brief1.mp3, m1-brief2.mp3...).
+La lista completa de nombres y textos está en docs/guion-voz-supervisora.md
